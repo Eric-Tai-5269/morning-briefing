@@ -13,6 +13,8 @@ config/site.json    站台設定、Notion 表單選項、觀察清單（75 檔�
 data/latest.json    今天的內容 ← Make 每天覆寫這個
 data/2026-08-01.json 當日存檔（每天新增一個）
 data/archive.json   { "dates": [...] } 日期選單靠它
+stocks.html         股市日報（右上角按鈕進入），讀 data/stocks/latest.json
+data/stocks/        股市日報每日資料（latest.json＋<交易日>.json）
 preview.html        單檔預覽版（資料內嵌），電腦上直接雙擊可看，不需部署、不用上傳也行
 robots.txt          Disallow（擋搜尋引擎）
 ```

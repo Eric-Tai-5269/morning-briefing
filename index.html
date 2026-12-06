@@ -97,52 +97,12 @@ a{color:var(--accent)}
 .news-src{font-size:11px;margin-top:6px}
 .news-src a{opacity:.85;text-decoration:none}.news-src a:hover{opacity:1}
 .sp-link{color:#1db954;font-weight:600;text-decoration:none;margin-left:8px}
-.stat-row{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap}
-.stat{flex:1;min-width:150px;background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
-.stat .k{font-size:12px;color:var(--muted)}
-.stat .chg{font-size:13px;font-weight:600;margin-top:2px}
-.stat .cm{font-size:13px;color:var(--text);line-height:1.55;margin-top:6px;opacity:.9}
 .bul{list-style:none;display:flex;flex-direction:column;gap:6px;margin:0;padding:0}
 .bul li{font-size:14px;line-height:1.6;color:var(--text);padding-left:16px;position:relative}
 .bul li::before{content:'';position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .bul li b{color:#fff}
 .advice{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
-.advice h3,.insights h3{font-size:13px;color:var(--accent);margin-bottom:8px;font-weight:700}
-.insights{background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:12px 18px;margin-bottom:6px}
-td.reason{font-size:13px;line-height:1.6}
-.stat .v{font-size:20px;font-weight:700;margin-top:2px}
-.up{color:var(--green)}.down{color:var(--red)}
-.sec-head{font-size:13px;font-weight:700;margin:18px 0 10px;border-left:3px solid var(--accent);padding-left:9px}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
-th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--border)}
-th{color:var(--muted);font-weight:600;font-size:12px}
-.pill{font-size:11px;padding:2px 8px;border-radius:20px;background:var(--bg2);border:1px solid var(--border);color:var(--muted)}
-.wl-tabs{display:flex;gap:8px;margin-bottom:10px}
-.wl-tabs button{background:var(--bg2);border:1px solid var(--border);color:var(--muted);padding:5px 14px;border-radius:8px;font-size:13px;cursor:pointer}
-.wl-tabs button.active{background:var(--accent);color:#04121f;font-weight:600}
-.stack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px;margin:6px 0}
-.stack{position:relative;padding-bottom:10px}
-.stack .layer{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px;background:var(--bg2);border:1px solid var(--border);height:100%}
-.stack .l2{width:86%;top:9px;opacity:.4}.stack .l1{width:93%;top:4px;opacity:.7}
-.stack-card{position:relative;z-index:3;background:linear-gradient(150deg,#1d2530,#232c38);border:1px solid var(--border);border-radius:14px;padding:14px 15px;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s;min-height:172px;display:flex;flex-direction:column}
-.stack-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.4);border-color:var(--accent)}
-.sc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
-.sc-cat{font-size:12px;color:var(--accent);font-weight:600;background:rgba(88,166,255,.12);padding:2px 9px;border-radius:20px}
-.sc-count{font-size:11px;color:var(--muted)}
-.sc-namerow{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.sc-name{font-size:21px;font-weight:700;line-height:1.2}
-.sc-code{font-size:13px;color:var(--muted);font-weight:500;margin-left:6px}
-.sc-chg{font-size:15px;font-weight:700;white-space:nowrap}
-.sc-theme{font-size:12.5px;color:var(--muted);margin-top:7px;flex:1;line-height:1.5}
-.sc-spark{margin-top:8px}
-.sc-foot{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
-.sc-risk{font-size:12.5px;font-weight:700}.sc-hint{font-size:11px;color:var(--muted)}
-.sc-dots{display:flex;gap:5px;margin-top:8px}
-.sc-dots i{width:6px;height:6px;border-radius:50%;background:var(--border)}.sc-dots i.on{background:var(--accent)}
-.stock-select{background:var(--bg2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:7px 12px;font-size:14px;font-weight:600;min-width:230px;cursor:pointer}
-.chart-note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5}
-.trade-date-note{font-size:11px;color:var(--muted);margin-bottom:12px;padding:6px 10px;background:var(--bg3);border-radius:6px;border-left:3px solid var(--accent)}
-.hl-box-old{background:linear-gradient(135deg,#1a2a1a,#16231b);border:1px solid var(--green);border-radius:12px;padding:12px 16px;margin-bottom:16px;font-size:12.5px;line-height:1.6}
+.advice h3{font-size:13px;color:var(--accent);margin-bottom:8px;font-weight:700}
 .cal-modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:1000;align-items:center;justify-content:center;padding:20px}
 .cal-modal-overlay.open{display:flex}
 .cal-modal{background:var(--card);border:1px solid var(--border);border-radius:14px;width:100%;max-width:380px;padding:20px 22px}
@@ -156,6 +116,35 @@ th{color:var(--muted);font-weight:600;font-size:12px}
 .btn-cancel{background:var(--bg2);color:var(--muted)}.btn-submit{background:#1f6feb;color:#fff;border-color:#1f6feb}
 .cal-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--green);color:#04121f;padding:10px 18px;border-radius:10px;font-size:13px;font-weight:600;z-index:1100;opacity:0;transition:opacity .3s;pointer-events:none}
 .cal-toast.show{opacity:1}
+.report-btn{background:var(--bg2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.report-btn:hover{border-color:var(--accent);color:var(--accent)}
+.yday{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.yday h3,.dsec h3{font-size:13px;color:var(--accent);font-weight:700;margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
+.yday .rate{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.yday .rate b{font-size:26px;font-weight:700}
+.yday .rate span{font-size:13px;color:var(--muted)}
+.ybar{height:8px;background:var(--bg3);border-radius:4px;overflow:hidden;margin-bottom:12px}
+.ybar i{display:block;height:100%;border-radius:4px}
+.ylist{list-style:none;display:flex;flex-direction:column;gap:6px}
+.ylist li{display:flex;align-items:center;gap:8px;font-size:14px;padding:7px 10px;background:var(--bg3);border-radius:8px}
+.ylist li .t{flex:1}
+.ylist li.done .t{color:var(--muted);text-decoration:line-through}
+.yok{font-size:13px;color:var(--green)}
+.write textarea{width:100%;min-height:160px;resize:vertical;background:var(--bg2);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font:15px/1.7 inherit;font-family:inherit}
+.write textarea:focus{outline:none;border-color:var(--accent)}
+.write .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.write .foot button{background:var(--bg3);color:var(--accent);border:1px solid var(--border);padding:5px 12px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer}
+.diary{display:flex;flex-direction:column;gap:16px}
+.dsec{border-top:1px solid var(--border);padding-top:14px}
+.moods{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.mood{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:10px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);font:inherit;transition:transform .15s,border-color .15s}
+.mood .e{font-size:28px;line-height:1.1;filter:grayscale(.55);transition:filter .15s}
+.mood .l{font-size:12px}
+.mood:hover{border-color:var(--accent)}
+.mood.on{border-color:var(--accent);background:rgba(88,166,255,.14);color:var(--text);transform:translateY(-2px)}
+.mood.on .e{filter:none}
+.mood:focus-visible,.write textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:600px){.moods{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .load-msg{padding:40px 20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
 @media (max-width:900px){.main{grid-template-columns:1fr}.full-width{grid-column:1}.stat{min-width:130px}.stack-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.highlights li{font-size:13.5px}}
 </style>
@@ -169,6 +158,7 @@ th{color:var(--muted);font-weight:600;font-size:12px}
 </div>
 <div class="head-right">
 <div class="weather-badge" id="w-box"><span class="w-icon">🌤️</span><div>—</div></div>
+<a class="report-btn" href="stocks.html">📈 股市日報</a>
 <select class="date-select" id="date-select" title="回看歷史"></select>
 <button class="notion-btn" id="add-cal-btn">➕ 加入 Notion 行事曆</button>
 </div>
@@ -203,11 +193,6 @@ var TOMORROW=(function(){var d=new Date();d.setDate(d.getDate()+1);return d.getF
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 function priClass(p){return p==="高"?"pri-high":p==="中"?"pri-mid":"pri-low";}
 function priIcon(p){return p==="高"?"🔴":p==="中"?"🟡":"🟢";}
-function riskColor(r){return (r==="低"||r==="中低")?"#3fb950":(r==="中")?"#d29922":(r==="中高")?"#f0883e":"#f85149";}
-function chgColor(c){return c>=0?"#3fb950":"#f85149";}
-/* 漲跌幅防呆：台股單日上限 10%，其他超過 60% 視為誤填（多半是把股價填成漲幅） */
-function qChg(code,mkt){var Q=(DATA.market&&DATA.market.quotes)||{},v=Q[code];if(v==null||isNaN(v))return null;v=+v;if(mkt==="TW"&&Math.abs(v)>10.5)return null;if(Math.abs(v)>60)return null;return v;}
-function qPrice(code,fb){var P=(DATA.market&&DATA.market.prices)||{};return P[code]!=null?+P[code]:fb;}
 function bullets(arr){return "<ul class='bul'>"+arr.map(function(t){return "<li>"+mdb(t)+"</li>";}).join("")+"</ul>";}
 function splitStars(s){return String(s||"").split("★").map(function(x){return x.trim().replace(/[。]\s*$/,"");}).filter(Boolean);}
 function fmtChg(c){if(c==null)return "—";return (c>=0?"+":"")+(Math.round(c*100)/100)+"%";}
@@ -231,20 +216,6 @@ var title=document.getElementById("cal-title").value.trim();
 if(!title){calToast("請先輸入事項名稱",false);return;}
 sendToCal(title,document.getElementById("cal-date").value,document.getElementById("cal-cat").value,document.getElementById("cal-pri").value);
 closeCalModal();
-}
-/* ---------- sparkline ---------- */
-function genSeries(code,chg,price,n){
-var seed=0;for(var i=0;i<code.length;i++)seed=(seed*31+code.charCodeAt(i))%1000000;
-function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
-var arr=[100];for(var d=1;d<n-1;d++){arr.push(arr[d-1]*(1+(rnd()-0.45)*0.02));}
-arr.push(arr[arr.length-1]*(1+(chg||0)/100));
-var k=price/arr[arr.length-1];
-return arr.map(function(x){return x*k;});
-}
-function sparkSVG(series,w,h,col){
-var min=Math.min.apply(null,series),max=Math.max.apply(null,series),rng=(max-min)||1;
-var pts=series.map(function(v,i){var x=(i/(series.length-1))*w;var y=h-((v-min)/rng)*(h-4)-2;return (Math.round(x*10)/10)+","+(Math.round(y*10)/10);}).join(" ");
-return "<svg width='"+w+"' height='"+h+"' viewBox='0 0 "+w+" "+h+"' preserveAspectRatio='none'><polyline points='"+pts+"' fill='none' stroke='"+col+"' stroke-width='1.6'/></svg>";
 }
 function mdb(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");}
 /* 舊資料相容：把 dateLabel 的長段落拆成條列 */
@@ -279,7 +250,7 @@ box.innerHTML="<span class='w-icon'>"+esc(w.icon||"🌤️")+"</span><div>"+rows
 function render(){
 var dl=String(DATA.dateLabel||DATA.date);
 document.getElementById("h-date").textContent=(DATA.dateShort||dl.split("——")[0].replace(/\*\*/g,"").trim())+" · "+SITE.site.location;
-document.getElementById("h-ver").textContent="版本 v"+DATA.date+" · "+SITE.site.cacheBustNote;
+document.getElementById("h-ver").textContent="版本 v"+briefDate()+" · "+SITE.site.cacheBustNote;
 renderWeather(DATA.weather||{});
 renderHighlights(DATA.highlights||splitHighlights(dl));
 // notion form options
@@ -292,12 +263,12 @@ app.innerHTML=
 cardSchedule()+
 cardMail()+
 cardNews()+
-cardMarket()+
+cardDiary()+
 "</div>";
 initSchedule();
 initMail();
 initNews();
-initMarket();
+initDiary();
 }
 /* Card 1: schedule */
 function cardSchedule(){
@@ -392,90 +363,56 @@ body.querySelectorAll(".news-section").forEach(function(s){s.classList.toggle("v
 };});
 body.querySelectorAll(".news-en").forEach(function(en){en.onclick=function(e){if(e.target&&e.target.closest&&e.target.closest("a"))return;var s=en.parentElement.querySelector(".news-summary"),a=en.querySelector(".arrow");s.classList.toggle("open");if(a)a.textContent=s.classList.contains("open")?"▴":"▾";};});
 }
-/* Card 4: market */
-function cardMarket(){
-var mk=DATA.market||{};
-var tw=(mk.indices||[]).filter(function(x){return x.market==="TW";});
-var us=(mk.indices||[]).filter(function(x){return x.market==="US";});
-function statCard(x){var c=x.change,cls=c==null?"":(c>=0?"up":"down"),arrow=c==null?"":(c>=0?" ▲":" ▼");
-var pts=x.changePts!=null?((x.changePts>=0?"+":"")+x.changePts+" "):"";
-var cm=x.comment!=null?x.comment:(x.note?splitStars(String(x.note).replace(/✅[^。]*。?|⚠️[^。]*。?/g,""))[0]||"":"");
-if(x.comment==null&&cm.length>40)cm=cm.replace(/\*\*/g,"").split("。")[0].slice(0,40);
-var noVal=!x.value||x.value==="—";
-return "<div class='stat'><div class='k'>"+esc(x.name)+"</div><div class='v "+cls+"'>"+(noVal&&c!=null?fmtChg(c):esc(x.value))+arrow+"</div>"+
-(c!=null&&!noVal?"<div class='chg "+cls+"'>"+esc(pts)+"("+fmtChg(c)+")</div>":"")+(cm?"<div class='cm'>"+mdb(cm)+"</div>":"")+"</div>";}
-var movers=(mk.movers||[]).map(function(r){return "<tr><td>"+esc(r.name)+"</td><td>"+esc(r.ticker)+"</td><td class='"+(r.change>=0?"up":"down")+"'>"+fmtChg(r.change)+"</td><td>"+esc(/未取得|沿用/.test(r.price||"")?"—":r.price)+"</td><td class='reason'>"+mdb(r.reason)+"</td></tr>";}).join("");
-return "<div class='card full-width'><div class='card-header'><h2>📈 股市概況</h2></div><div class='card-body'>"+
-(function(){var ins=(mk.insights&&mk.insights.length)?mk.insights:splitStars(mk.highlight).concat(splitStars(mk.note)).slice(0,5);
-return ins.length?"<div class='insights'><h3>📊 市場解讀</h3>"+bullets(ins)+"</div>":"";})()+
-"<div class='sec-head'>🇹🇼 台股指數 · ETF</div><div class='stat-row'>"+tw.map(statCard).join("")+"</div>"+
-"<div class='sec-head'>🇺🇸 美股指數 · ETF</div><div class='stat-row'>"+us.map(statCard).join("")+"</div>"+
-"<div class='sec-head'>🗂️ 觀察清單 · 分類堆疊卡（點卡片切換同類個股）</div>"+
-"<div class='wl-tabs' id='mkt-tabs'><button class='active' data-mkt='TW'>🇹🇼 台股</button><button data-mkt='US'>🇺🇸 美股</button></div>"+
-"<div id='stack-grid' class='stack-grid'></div>"+
-
-"<div class='sec-head'>📈 個股走勢 · 從全部個股挑選</div>"+
-"<div style='background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:10px'>"+
-"<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px'><select id='mover-select' class='stock-select'></select>"+
-"<div class='wl-tabs' id='range-tabs' style='margin-bottom:0'><button data-rg='5'>1 週</button><button class='active' data-rg='22'>1 月</button></div></div>"+
-"<div id='mover-head' style='font-size:13px;margin:4px 0 8px'></div><div id='mover-chart'></div>"+
-"</div>"+
-"<div class='sec-head'>⚡ 當日漲跌幅 ≥5% 個股</div><table style='margin-bottom:12px'><thead><tr><th>標的</th><th>代號</th><th>當日漲跌</th><th>價位</th><th>原因</th></tr></thead><tbody>"+movers+"</tbody></table>"+
+/* Card 4: 小日記（上：昨日完成度／中：心情／下：日記） */
+function briefDate(){return DATA.date||new URLSearchParams(location.search).get("date")||((ARCHIVE.dates||[]).slice().sort().reverse()[0])||"";}
+function mdLabel(d){var p=String(d).split("-");if(p.length<3)return d;var w="日一二三四五六"[new Date(+p[0],+p[1]-1,+p[2]).getDay()];return (+p[1])+"/"+(+p[2])+"（"+w+"）";}
+var MOODS=[["😄","喜"],["😠","怒"],["😢","哀"],["🥰","樂"],["😌","平靜"],["😴","好累"],["😰","焦慮"],["🤩","興奮"]];
+function cardDiary(){
+return "<div class='card full-width'><div class='card-header'><h2>📔 小日記</h2><span class='hint' id='write-date'></span></div>"+
+"<div class='card-body diary'>"+
+"<div class='yday' id='yday'></div>"+
+"<div class='dsec'><h3>🎭 今天的心情</h3><div class='moods' id='moods'></div></div>"+
+"<div class='dsec write'><h3>✍️ 寫點什麼</h3>"+
+"<textarea id='diary-text' placeholder='今天做了什麼、卡在哪裡、明天想先做什麼……'></textarea>"+
+"<div class='foot'><span id='diary-status'>自動儲存在這台裝置</span><span><span id='diary-count'>0 字</span> <button id='diary-copy'>📋 複製</button></span></div></div>"+
 "</div></div>";
 }
-function initMarket(){
-var WL=SITE.watchlist, Q=(DATA.market&&DATA.market.quotes)||{};
-function build(mkt){
-var data=WL[mkt]||{},grid=document.getElementById("stack-grid");grid.innerHTML="";
-Object.keys(data).forEach(function(cat){
-var arr=data[cat],idx=0;
-var wrap=document.createElement("div");wrap.className="stack";
-wrap.innerHTML=(arr.length>1?"<div class='layer l2'></div><div class='layer l1'></div>":"")+"<div class='stack-card'></div>";
-var card=wrap.querySelector(".stack-card");
-function paint(){
-var s=arr[idx],code=s[1],chg=qChg(code,mkt),price=qPrice(code,s[4]||100),ccy=mkt==="TW"?"NT$":"$";
-var col=(chg==null?"#8b949e":chgColor(chg));
-var series=genSeries(code,chg||0,price,22);
-card.innerHTML="<div class='sc-top'><span class='sc-cat'>"+esc(cat)+"</span><span class='sc-count'>"+(idx+1)+" / "+arr.length+"</span></div>"+
-"<div class='sc-namerow'><span class='sc-name'>"+esc(s[0])+"<span class='sc-code'>"+esc(code)+"</span></span><span class='sc-chg' style='color:"+col+"'>"+fmtChg(chg)+"</span></div>"+
-"<div class='sc-theme'>"+esc(s[2])+"</div>"+
-"<div class='sc-spark'>"+sparkSVG(series,180,34,col)+"</div>"+
-"<div class='sc-foot'><span class='sc-risk' style='color:"+riskColor(s[3])+"'>風險 "+esc(s[3])+"</span>"+(arr.length>1?"<span class='sc-hint'>點擊切換 ▸</span>":"")+"</div>"+
-"<div class='sc-dots'>"+arr.map(function(_,k){return "<i class='"+(k===idx?"on":"")+"'></i>";}).join("")+"</div>";
+function initDiary(){
+var dg=DATA.diary||{},y=dg.yesterday,box=document.getElementById("yday"),today=briefDate();
+document.getElementById("write-date").textContent=mdLabel(today);
+/* 1. 昨日完成度 */
+var h="<h3><span>📊 昨日完成度</span>"+(y&&y.date?"<span style='color:var(--muted);font-weight:500'>"+esc(mdLabel(y.date))+"</span>":"")+"</h3>",pend=[];
+if(!y||!Array.isArray(y.tasks)){h+="<div class='yok' style='color:var(--muted)'>今天的資料沒有附上昨日行程</div>";}
+else if(!y.tasks.length){h+="<div class='yok' style='color:var(--muted)'>昨天沒有排定事項</div>";}
+else{
+  var tot=y.tasks.length,done=y.tasks.filter(function(t){return t.done;}).length,p=Math.round(done/tot*100);
+  var col=p>=80?"var(--green)":p>=50?"var(--yellow)":"var(--red)";
+  pend=y.tasks.filter(function(t){return !t.done;});
+  h+="<div class='rate'><b style='color:"+col+"'>"+p+"%</b><span>完成 "+done+" / "+tot+" 項</span></div><div class='ybar'><i style='width:"+p+"%;background:"+col+"'></i></div>";
+  h+=pend.length?"<div style='font-size:13px;margin-bottom:8px'>⚠️ 還有 <b style='color:var(--red)'>"+pend.length+"</b> 項沒完成：</div><ul class='ylist'>"+
+    pend.map(function(t,i){return "<li><span class='t'>"+esc(t.title)+"</span>"+(t.pri?"<span class='badge "+priClass(t.pri)+"'>"+priIcon(t.pri)+" "+esc(t.pri)+"</span>":"")+"<button class='task-tmr' data-i='"+i+"'>➕ 排到今天</button></li>";}).join("")+"</ul>"
+    :"<div class='yok'>🎉 昨天的事項全部完成</div>";
 }
-paint();
-if(arr.length>1)card.onclick=function(){idx=(idx+1)%arr.length;paint();};
-grid.appendChild(wrap);
-});
-}
-document.querySelectorAll("#mkt-tabs button").forEach(function(b){b.onclick=function(){document.querySelectorAll("#mkt-tabs button").forEach(function(x){x.classList.remove("active");});b.classList.add("active");build(b.dataset.mkt);};});
-build("TW");
-// mover chart
-var sel=document.getElementById("mover-select"),flat={};
-[["TW","🇹🇼 台股"],["US","🇺🇸 美股"]].forEach(function(mk){
-var og=document.createElement("optgroup");og.label=mk[1];var data=WL[mk[0]]||{};
-Object.keys(data).forEach(function(cat){data[cat].forEach(function(s){
-var code=s[1],key=mk[0]+"|"+code,chg=qChg(code,mk[0]);
-var o=document.createElement("option");o.value=key;o.textContent=s[0]+"　"+code+"（"+fmtChg(chg)+"）";og.appendChild(o);
-flat[key]={name:s[0],code:code,chg:chg,price:qPrice(code,s[4]||100),ccy:mk[0]==="TW"?"NT$":"$"};
-});});
-sel.appendChild(og);
-});
-var rng=22;
-function drawMover(){
-var f=flat[sel.value];if(!f)return;
-var full=genSeries(f.code,f.chg||0,f.price,22),n=Math.min(rng,full.length),series=full.slice(-n);
-var first=series[0],last=series[series.length-1],winChg=(last-first)/first*100;
-var col=(f.chg==null?"#8b949e":chgColor(f.chg)),dec=f.price<20?2:(f.price<100?1:0);
-document.getElementById("mover-head").innerHTML="<strong>"+esc(f.name)+"</strong> <span class='pill'>"+esc(f.code)+"</span>"+
-"<span style='font-weight:700;margin-left:6px'>"+f.ccy+last.toFixed(dec)+"</span>"+
-"<span style='color:"+col+";font-weight:700;margin-left:8px'>當日 "+fmtChg(f.chg)+"</span>"+
-"<span style='color:"+(winChg>=0?"#3fb950":"#f85149")+";margin-left:10px'>區間("+(rng===5?"1週":"1月")+") "+(winChg>=0?"+":"")+winChg.toFixed(2)+"%</span>";
-document.getElementById("mover-chart").innerHTML=sparkSVG(series,640,150,col).replace("width='640' height='150'","width='100%' height='150'");
-}
-document.querySelectorAll("#range-tabs button").forEach(function(b){b.onclick=function(){document.querySelectorAll("#range-tabs button").forEach(function(x){x.classList.remove("active");});b.classList.add("active");rng=+b.dataset.rg;drawMover();};});
-sel.onchange=drawMover;
-sel.value="TW|2330";drawMover();
+box.innerHTML=h;
+box.querySelectorAll(".task-tmr").forEach(function(b){b.onclick=function(){var t=pend[+b.dataset.i];sendToCal(t.title,today,t.cat||"家事",t.pri||"中");b.classList.add("sent");b.textContent="✅ 已排今天";b.disabled=true;};});
+/* 2+3. 心情與日記：先存在這台裝置 */
+var ta=document.getElementById("diary-text"),st=document.getElementById("diary-status"),cnt=document.getElementById("diary-count"),key="diary:"+today,timer=null,ENTRY={mood:[],text:""};
+var store=null;try{store=window.localStorage;store.setItem("__t","1");store.removeItem("__t");}catch(e){store=null;}
+if(store){try{var raw=store.getItem(key);if(raw){var o=JSON.parse(raw);ENTRY.mood=Array.isArray(o.mood)?o.mood:[];ENTRY.text=String(o.text||"");}}catch(e){}}
+else st.textContent="這個瀏覽器無法儲存，關掉頁面前請先複製";
+ta.value=ENTRY.text;
+function stamp(){var d=new Date();return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");}
+function save(){ENTRY.text=ta.value;ENTRY.updated=new Date().toISOString();if(!store)return;try{store.setItem(key,JSON.stringify(ENTRY));st.textContent="✅ 已儲存 "+stamp();}catch(e){st.textContent="儲存失敗，請先複製";}}
+function upd(){cnt.textContent=ta.value.replace(/\s/g,"").length+" 字";}
+ta.oninput=function(){upd();st.textContent="輸入中…";clearTimeout(timer);timer=setTimeout(save,600);};
+upd();
+var mb=document.getElementById("moods");
+function paintMoods(){mb.innerHTML=MOODS.map(function(m){var on=ENTRY.mood.indexOf(m[1])>=0;return "<button type='button' class='mood"+(on?" on":"")+"' data-m='"+m[1]+"' aria-pressed='"+on+"'><span class='e'>"+m[0]+"</span><span class='l'>"+m[1]+"</span></button>";}).join("");
+  mb.querySelectorAll(".mood").forEach(function(b){b.onclick=function(){var m=b.dataset.m,i=ENTRY.mood.indexOf(m);if(i>=0)ENTRY.mood.splice(i,1);else ENTRY.mood.push(m);paintMoods();save();};});}
+paintMoods();
+document.getElementById("diary-copy").onclick=function(){var b=this,emo=MOODS.filter(function(m){return ENTRY.mood.indexOf(m[1])>=0;}).map(function(m){return m[0]+m[1];}).join(" ");
+  var txt=mdLabel(today)+" 小日記"+(emo?"\n心情："+emo:"")+"\n"+ta.value;
+  try{navigator.clipboard.writeText(txt).then(function(){b.textContent="✅ 已複製";setTimeout(function(){b.textContent="📋 複製";},1500);},function(){ta.select();});}catch(e){ta.select();}};
 }
 /* ---------- boot ---------- */
 function bindStatic(){
@@ -515,4 +452,4 @@ if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded"
 </script>
 </body>
 </html>
-<!-- build 2026-11-15T15:03+08 -->
+<!-- build 2026-12-06T23:55+08 · 移除股市區、加小日記與股市日報按鈕 -->
