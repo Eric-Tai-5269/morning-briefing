@@ -393,6 +393,7 @@ else{
     pend.map(function(t,i){return "<li><span class='t'>"+esc(t.title)+"</span>"+(t.pri?"<span class='badge "+priClass(t.pri)+"'>"+priIcon(t.pri)+" "+esc(t.pri)+"</span>":"")+"<button class='task-tmr' data-i='"+i+"'>➕ 排到今天</button></li>";}).join("")+"</ul>"
     :"<div class='yok'>🎉 昨天的事項全部完成</div>";
 }
+var YSUM=(y&&Array.isArray(y.tasks))?{date:y.date,done:y.tasks.filter(function(t){return t.done;}).length,total:y.tasks.length,pending:pend.map(function(t){return t.title;})}:null;
 box.innerHTML=h;
 box.querySelectorAll(".task-tmr").forEach(function(b){b.onclick=function(){var t=pend[+b.dataset.i];sendToCal(t.title,today,t.cat||"家事",t.pri||"中");b.classList.add("sent");b.textContent="✅ 已排今天";b.disabled=true;};});
 /* 2+3. 心情與日記：先存在這台裝置 */
@@ -401,8 +402,18 @@ var store=null;try{store=window.localStorage;store.setItem("__t","1");store.remo
 if(store){try{var raw=store.getItem(key);if(raw){var o=JSON.parse(raw);ENTRY.mood=Array.isArray(o.mood)?o.mood:[];ENTRY.text=String(o.text||"");}}catch(e){}}
 else st.textContent="這個瀏覽器無法儲存，關掉頁面前請先複製";
 ta.value=ENTRY.text;
+loadJSON("diary/"+today+".json").then(function(r){if(!r||!r.updated)return;lastPushed=JSON.stringify({date:today,mood:r.mood||[],text:r.text||"",updated:r.updated,yesterday:r.yesterday||null});
+  if(!ENTRY.updated||r.updated>ENTRY.updated){ENTRY.mood=Array.isArray(r.mood)?r.mood:[];ENTRY.text=String(r.text||"");ENTRY.updated=r.updated;ta.value=ENTRY.text;upd();paintMoods();st.textContent="☁️ 已載入 GitHub 上的版本";}}).catch(function(){});
 function stamp(){var d=new Date();return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");}
-function save(){ENTRY.text=ta.value;ENTRY.updated=new Date().toISOString();if(!store)return;try{store.setItem(key,JSON.stringify(ENTRY));st.textContent="✅ 已儲存 "+stamp();}catch(e){st.textContent="儲存失敗，請先複製";}}
+function save(){ENTRY.text=ta.value;ENTRY.updated=new Date().toISOString();queueCloud();if(!store)return;try{store.setItem(key,JSON.stringify(ENTRY));st.textContent="✅ 已存在這台裝置 "+stamp()+(SYNC?"，稍後同步到 GitHub":"");}catch(e){st.textContent="儲存失敗，請先複製";}}
+/* 同步到 GitHub：經 Make webhook（type=diary）寫 diary/<日期>.json；停止輸入 45 秒或離開頁面時送出，內容沒變就不送 */
+var SYNC=!!(SITE&&SITE.diarySync&&HOOK),lastPushed=null,cloudTimer=null;
+function payload(){return JSON.stringify({date:today,mood:ENTRY.mood,text:ENTRY.text,updated:ENTRY.updated,yesterday:YSUM});}
+function pushCloud(){if(!SYNC||!ENTRY.updated)return;var p=payload();if(p===lastPushed)return;lastPushed=p;
+  try{fetch(HOOK,{method:"POST",mode:"no-cors",keepalive:true,body:new URLSearchParams({type:"diary",date:today,payload:p})}).then(function(){st.textContent="☁️ 已送到 GitHub "+stamp();},function(){lastPushed=null;st.textContent="⚠️ GitHub 同步失敗，已存在這台裝置";});}catch(e){lastPushed=null;}}
+function queueCloud(){if(!SYNC)return;clearTimeout(cloudTimer);cloudTimer=setTimeout(pushCloud,45000);}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")pushCloud();});
+window.addEventListener("pagehide",pushCloud);
 function upd(){cnt.textContent=ta.value.replace(/\s/g,"").length+" 字";}
 ta.oninput=function(){upd();st.textContent="輸入中…";clearTimeout(timer);timer=setTimeout(save,600);};
 upd();
