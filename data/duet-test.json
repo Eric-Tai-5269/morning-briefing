@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-18",
+ "dateShort": "12/18",
+ "dateLabel": "2026 年 12 月 18 日（週五）・Duet 試跑",
+ "highlights": [
+  "**Duet 試跑**：這頁由 Claude Duet 產生，新聞只抓半島電視台",
+  "**日文期末考**：Moodle 今晚貼了期末考通知和扣考名單，記得看一下",
+  "**教務系統停機**：12/23 18:00–22:00，選課相關事情白天做完",
+  "**降溫**：週日 12/20 冷氣團報到，南部低溫約 16–17 度",
+  "**TXT 高雄加場**：12/19–12/20 開賣",
+  "**日銀升息**：利率升到 1.5%，1995 年以來最高"
+ ],
+ "weather": {
+  "icon": "⛅",
+  "high": 28,
+  "low": 20,
+  "cities": [
+   {
+    "name": "台北",
+    "high": 28,
+    "low": 20,
+    "desc": "陰時多雲短暫雨（昨晚資料）"
+   },
+   {
+    "name": "台南",
+    "high": 28,
+    "low": 21,
+    "desc": "晴時多雲（舊資料）"
+   }
+  ],
+  "alerts": [
+   "週日 12/20 起冷氣團南下，北部週一、週二低溫約 12–15 度，南部約 16–17 度（中央社 12/16 報導）"
+  ]
+ },
+ "schedule": {
+  "available": true,
+  "tasks": [
+   {
+    "title": "倒垃圾",
+    "pri": "低",
+    "cat": "家事",
+    "time": "",
+    "done": false
+   }
+  ],
+  "advice": [
+   "**倒垃圾**：順便把昨天沒洗的衣服一起處理",
+   "**日文**：先看期末考通知的 PDF，確認自己班的時段",
+   "**保暖**：週末降溫，厚外套先拿出來"
+  ]
+ },
+ "mail": {
+  "items": [
+   {
+    "level": "high",
+    "from": "NCKU Moodle／黃宇誠",
+    "subject": "日文課期末考通知",
+    "todo": "看附件 PDF，確認考試時段與注意事項",
+    "title": "日文（三）期末考通知",
+    "kind": "課程",
+    "detail": "助教在日文（三）公佈欄貼了期末考通知，考試時段和注意事項在附件 115-1考試注意事項.pdf。",
+    "deadline": "",
+    "calendar": false
+   },
+   {
+    "level": "high",
+    "from": "NCKU Moodle／黃宇誠",
+    "subject": "期末考扣考名單",
+    "todo": "確認自己不在扣考名單上",
+    "title": "日文（三）期末考扣考名單",
+    "kind": "課程",
+    "detail": "公佈欄貼了 5~6 班的扣考名單圖片，有疑問可寄信給助教。",
+    "deadline": "",
+    "calendar": false
+   },
+   {
+    "level": "mid",
+    "from": "計網中心",
+    "subject": "教務處系統停機公告",
+    "todo": "12/23 晚上前把選課相關事情做完",
+    "title": "12/23 晚上教務系統停機",
+    "kind": "公告",
+    "detail": "為了下學期選課分流，12/23（三）18:00–22:00 教務、學務等行政系統停止服務。",
+    "deadline": "2026-12-23",
+    "calendar": false
+   },
+   {
+    "level": "low",
+    "from": "電機系",
+    "subject": "EBiM-SN 2027 機器人競賽招募",
+    "todo": "有興趣的話 12/31 前報名",
+    "title": "大專機器人競賽 12/31 截止",
+    "kind": "活動",
+    "detail": "臺灣大專院校機器人競賽開放組隊報名，12/31 截止。",
+    "deadline": "2026-12-31",
+    "calendar": false
+   },
+   {
+    "level": "low",
+    "from": "教學發展中心",
+    "subject": "校學士學位開放申請",
+    "todo": "想跨領域的話 1/8 前申請",
+    "title": "校學士學位申請至 1/8",
+    "kind": "公告",
+    "detail": "115-1 校學士學位開放申請，到 2027/1/8 23:59 截止。",
+    "deadline": "2027-01-08",
+    "calendar": false
+   }
+  ]
+ },
+ "diary": {
+  "yesterday": {
+   "date": "昨天 2026-12-17",
+   "tasks": [
+    {
+     "title": "洗衣服",
+     "pri": "低",
+     "cat": "家事",
+     "done": false
+    }
+   ]
+  }
+ },
+ "news": {
+  "groups": [
+   {
+    "label": "頭條",
+    "items": [
+     {
+      "en": "Qatar continuing mediation efforts between US and Iran",
+      "zh": "卡達：持續居中調停美伊",
+      "summary": "卡達總理表示仍在華府與德黑蘭之間斡旋，目標是維持對話管道、避免局勢升高。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+     },
+     {
+      "en": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+      "zh": "以色列挺納坦雅胡抗議爆衝突，11 人被捕",
+      "summary": "以色列新政府指責前總理煽動選後暴力，警方已逮捕 11 人。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+     },
+     {
+      "en": "Death toll from India coal mine explosion rises to 42",
+      "zh": "印度煤礦爆炸死亡人數升至 42 人",
+      "summary": "爆炸六天後死亡人數持續上升，部分坑道一氧化碳濃度超過容許值 40 倍。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+     },
+     {
+      "en": "US military strike on boat in the Caribbean kills three people",
+      "zh": "美軍在加勒比海攻擊船隻，3 人死亡",
+      "summary": "這是三週內第四次類似攻擊，川普政府在船隻攻擊中已造成超過 250 人死亡。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+     },
+     {
+      "en": "Europe's far-right movements are gaining power. Can they work together?",
+      "zh": "歐洲極右派勢力上升，能否聯手？",
+      "summary": "極右派領袖齊聚羅馬，但在烏克蘭與歐盟預算問題上意見分歧。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together"
+     }
+    ]
+   },
+   {
+    "label": "科技",
+    "items": [
+     {
+      "en": "Can AI Break the Locks Protecting Your Data?",
+      "zh": "AI 能破解保護資料的加密嗎？",
+      "summary": "AI 實驗室表示在部分保護網路的密碼學中找到弱點，引發資安疑慮。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data"
+     }
+    ]
+   },
+   {
+    "label": "運動",
+    "items": [
+     {
+      "en": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+      "zh": "維尼修斯破門，皇馬晉級國王盃 16 強",
+      "summary": "皇家馬德里與巴薩、馬競和衛冕的皇家社會一起進入西班牙國王盃 16 強。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football"
+     },
+     {
+      "en": "Everton crush Fleetwood Town's League Cup dream to reach semifinals",
+      "zh": "艾佛頓擊敗弗利特伍德，挺進聯賽盃四強",
+      "summary": "艾佛頓四強將對上曼城，力拚結束 30 多年無冠紀錄。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski"
+     },
+     {
+      "en": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+      "zh": "Netflix 拿下 2030、2034 世界盃美國轉播權",
+      "summary": "FIFA 證實 Netflix 擊敗福斯，取得接下來兩屆男足世界盃的美國轉播權。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox"
+     }
+    ]
+   },
+   {
+    "label": "產業動態",
+    "items": [
+     {
+      "en": "Japan hikes interest rates to highest level since 1995",
+      "zh": "日銀升息至 1.5%，1995 年以來最高",
+      "summary": "日本央行以 AI 熱潮與能源成本上升為由，把政策利率調到 1.5%。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+     },
+     {
+      "en": "US's Bessent says the dollar's reign will endure",
+      "zh": "貝森特：美元地位不會動搖",
+      "summary": "文章分析指出，儘管對手國積極去美元化，美元目前仍沒有真正的挑戰者。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right"
+     }
+    ]
+   },
+   {
+    "label": "追星",
+    "items": [
+     {
+      "en": "TXT add Kaohsiung dates, sale on 12/19–12/20",
+      "zh": "TXT 高雄巨蛋 3/5–3/7，加場 12/19–12/20 開賣",
+      "summary": "TXT 2027/3/5–3/7 在高雄巨蛋開唱，加場票 12/19、12/20 開賣。",
+      "source": "商周",
+      "url": "https://www.businessweekly.com.tw/style/blog/3023592"
+     },
+     {
+      "en": "YOASOBI play Taipei Dome on 9 and 10 January 2027",
+      "zh": "YOASOBI 1/9–1/10 台北大巨蛋",
+      "summary": "票價 1,800–6,880 元，遠大售票、實名制抽選。",
+      "source": "商周",
+      "url": "https://www.businessweekly.com.tw/style/blog/3023592"
+     },
+     {
+      "en": "TXT Japan and Hong Kong tour dates",
+      "zh": "TXT 東京 1/7–8、大阪 1/30–31、名古屋 2/20–21、香港 6/19–20",
+      "summary": "Soompi 2027 巡演總表列出 TXT 日本與香港場次。",
+      "source": "Soompi",
+      "url": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+     },
+     {
+      "en": "BABYMONSTER Hong Kong, Saitama and Seoul",
+      "zh": "BABYMONSTER 香港 1/9、埼玉 4/24–25、首爾 5/7–9",
+      "summary": "Soompi 2027 巡演總表列出寶怪的香港、日本、首爾場次。",
+      "source": "Soompi",
+      "url": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+     },
+     {
+      "en": "IVE Seoul concerts on 29–30 January",
+      "zh": "IVE 首爾 1/29–30",
+      "summary": "Soompi 2027 巡演總表列出 IVE 首爾兩場。",
+      "source": "Soompi",
+      "url": "https://www.soompi.com/article/1880039wpp/2027-k-pop-tour-masterlist-concerts-fan-meetings-and-more"
+     }
+    ]
+   }
+  ]
+ }
+}
