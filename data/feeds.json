@@ -1,28 +1,77 @@
 {
- "generated": "2026-12-28 08:58",
+ "generated": "2026-12-29 11:39",
  "errors": [],
  "groups": {
   "頭條": [
    {
     "source": "BBC",
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-    "time": "2026-12-28 06:37"
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+    "time": "2026-12-29 10:58"
    },
    {
     "source": "BBC",
-    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-    "time": "2026-12-28 05:55"
+    "title": "How Canada is turning its cultural hits into a soft power play",
+    "desc": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+    "time": "2026-12-29 08:08"
+   },
+   {
+    "source": "BBC",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+    "time": "2026-12-29 08:02"
+   },
+   {
+    "source": "BBC",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+    "time": "2026-12-28 16:29"
+   },
+   {
+    "source": "BBC",
+    "title": "Japan executes man who stabbed 19 people to death in a care home",
+    "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+    "time": "2026-12-28 15:15"
+   },
+   {
+    "source": "BBC",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+    "time": "2026-12-28 11:37"
    },
    {
     "source": "BBC",
     "title": "Serbia's student-led movement declares victory in presidential election",
     "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-    "time": "2026-12-28 05:08"
+    "time": "2026-12-28 11:10"
+   },
+   {
+    "source": "BBC",
+    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "desc": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+    "time": "2026-12-28 09:13"
+   },
+   {
+    "source": "BBC",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+    "time": "2026-12-28 07:05"
+   },
+   {
+    "source": "BBC",
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+    "time": "2026-12-28 06:37"
    },
    {
     "source": "BBC",
@@ -54,13 +103,6 @@
    },
    {
     "source": "BBC",
-    "title": "Beirut flights to resume after street protests stopped air travel",
-    "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-    "time": "2026-12-27 17:18"
-   },
-   {
-    "source": "BBC",
     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
@@ -74,268 +116,212 @@
     "time": "2026-12-27 16:33"
    },
    {
-    "source": "BBC",
-    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-    "desc": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
-    "time": "2026-12-27 08:03"
-   },
-   {
-    "source": "BBC",
-    "title": "Korean food is having a global moment - but is struggling at home",
-    "desc": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-    "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
-    "time": "2026-12-27 07:05"
-   },
-   {
-    "source": "BBC",
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-    "time": "2026-12-27 04:45"
-   },
-   {
-    "source": "BBC",
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-    "time": "2026-12-27 03:03"
-   },
-   {
-    "source": "BBC",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "desc": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-    "time": "2026-12-27 01:10"
-   },
-   {
-    "source": "BBC",
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-    "time": "2026-12-27 00:48"
-   },
-   {
-    "source": "BBC",
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
-    "time": "2026-12-27 00:14"
-   },
-   {
-    "source": "BBC",
-    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-    "time": "2026-12-26 23:19"
+    "source": "Al Jazeera",
+    "title": "At least two dead, several missing in western Germany building collapse",
+    "desc": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+    "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+    "time": "2026-12-29 11:20"
    },
    {
     "source": "Al Jazeera",
-    "title": "After France, who will shape the Sahel?",
-    "desc": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-    "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel",
-    "time": "2026-12-28 08:33"
+    "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+    "desc": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+    "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
+    "time": "2026-12-29 10:30"
    },
    {
     "source": "Al Jazeera",
-    "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-    "desc": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-    "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
-    "time": "2026-12-28 08:17"
+    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "desc": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+    "time": "2026-12-29 10:11"
    },
    {
     "source": "Al Jazeera",
-    "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-    "desc": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
-    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-    "time": "2026-12-28 08:09"
+    "title": "What does the US stand to gain from attacking Cuba?",
+    "desc": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+    "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
+    "time": "2026-12-29 09:54"
    },
    {
     "source": "Al Jazeera",
-    "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-    "desc": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
-    "time": "2026-12-28 08:00"
+    "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+    "desc": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+    "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+    "time": "2026-12-29 08:56"
    },
    {
     "source": "Al Jazeera",
-    "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-    "desc": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-    "time": "2026-12-28 07:30"
+    "title": "Morocco’s Israel ties face public opposition over Gaza war",
+    "desc": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+    "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
+    "time": "2026-12-29 08:11"
    },
    {
     "source": "Al Jazeera",
-    "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-    "desc": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
-    "time": "2026-12-28 07:11"
+    "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+    "desc": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+    "time": "2026-12-29 08:00"
    },
    {
     "source": "Al Jazeera",
-    "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-    "desc": "Sunday's victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
-    "time": "2026-12-28 04:50"
+    "title": "British couple imprisoned in Iran plead for international help",
+    "desc": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
+    "time": "2026-12-29 07:34"
    },
    {
     "source": "Al Jazeera",
-    "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-    "desc": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
-    "time": "2026-12-28 04:45"
+    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+    "desc": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+    "time": "2026-12-29 07:01"
    },
    {
     "source": "Al Jazeera",
-    "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-    "desc": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
-    "time": "2026-12-28 04:37"
+    "title": "Why did Trump strike Cuba now?",
+    "desc": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+    "time": "2026-12-29 06:34"
    },
    {
     "source": "Al Jazeera",
-    "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-    "desc": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
-    "time": "2026-12-28 03:20"
+    "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+    "desc": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+    "time": "2026-12-29 05:57"
    },
    {
     "source": "Al Jazeera",
-    "title": "Ebola cases soar to 14,000 in DR Congo",
-    "desc": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
-    "time": "2026-12-28 02:01"
+    "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+    "desc": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+    "time": "2026-12-29 04:28"
    },
    {
     "source": "Al Jazeera",
-    "title": "Helicopter crash in Nepal kills all four on board",
-    "desc": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-    "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
-    "time": "2026-12-28 01:59"
+    "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+    "desc": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+    "time": "2026-12-29 04:23"
    },
    {
     "source": "Al Jazeera",
-    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-    "desc": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-    "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation",
-    "time": "2026-12-28 01:54"
+    "title": "Experts say US strike on Cuba violates domestic and international law",
+    "desc": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+    "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+    "time": "2026-12-29 04:02"
    }
   ],
   "運動": [
    {
     "source": "Al Jazeera",
-    "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-    "desc": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
-    "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late",
-    "time": "2026-12-28 07:03"
-   },
-   {
-    "source": "Al Jazeera",
-    "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-    "desc": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-    "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone",
-    "time": "2026-12-28 03:04"
+    "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+    "desc": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+    "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window",
+    "time": "2026-12-29 04:42"
    },
    {
     "source": "BBC",
-    "title": "Who has made Troy's Premier League team of the week?",
-    "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko",
-    "time": "2026-12-28 07:56"
+    "title": "Second seed Van Veen out after superb Gurney comeback",
+    "desc": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+    "time": "2026-12-29 07:10"
    },
    {
     "source": "BBC",
-    "title": "Greaves makes history with win to reach last 16",
-    "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo",
-    "time": "2026-12-28 07:45"
+    "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "desc": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o",
+    "time": "2026-12-29 04:08"
    },
    {
     "source": "BBC",
-    "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-    "desc": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
-    "time": "2026-12-28 07:21"
+    "title": "McParland hat-trick helps Northampton past Quins",
+    "desc": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo",
+    "time": "2026-12-29 03:47"
    },
    {
     "source": "BBC",
-    "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-    "desc": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
-    "time": "2026-12-28 07:01"
+    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+    "desc": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+    "time": "2026-12-29 03:25"
    },
    {
     "source": "BBC",
-    "title": "Woods wants to play majors in 2027 after 'long journey'",
-    "desc": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-    "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo",
-    "time": "2026-12-28 06:11"
+    "title": "Stokesian Sonny shows he can handle the heat",
+    "desc": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
+    "time": "2026-12-29 03:06"
    },
    {
     "source": "BBC",
-    "title": "Munster defeat Leinster in gruelling affair",
-    "desc": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo",
-    "time": "2026-12-28 05:45"
+    "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "desc": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
+    "time": "2026-12-29 01:40"
    },
    {
     "source": "BBC",
-    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-    "desc": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
-    "time": "2026-12-28 05:32"
+    "title": "Man Utd transfer stance could open door to Amad exit",
+    "desc": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
+    "time": "2026-12-29 01:25"
    },
    {
     "source": "BBC",
-    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-    "desc": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
-    "time": "2026-12-28 05:30"
+    "title": "Horner in the running to be Ferrari team boss",
+    "desc": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo",
+    "time": "2026-12-29 00:25"
    },
    {
     "source": "BBC",
-    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-    "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
-    "time": "2026-12-28 05:30"
+    "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+    "desc": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+    "time": "2026-12-29 00:21"
    },
    {
     "source": "BBC",
-    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-    "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
-    "time": "2026-12-28 05:11"
+    "title": "Brilliant Bedingham leaves England needing history",
+    "desc": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o",
+    "time": "2026-12-29 00:06"
    },
    {
     "source": "BBC",
-    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-    "desc": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
-    "time": "2026-12-28 05:09"
+    "title": "Paul considering retirement after defeat by Doumbe",
+    "desc": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o",
+    "time": "2026-12-29 00:05"
    },
    {
     "source": "BBC",
-    "title": "Inter weigh up Donnarumma move - Monday's gossip",
-    "desc": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
-    "time": "2026-12-28 04:48"
+    "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+    "desc": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo",
+    "time": "2026-12-28 23:42"
    },
    {
     "source": "BBC",
-    "title": "Tigers ransack Bath to storm back to top of Prem",
-    "desc": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo",
-    "time": "2026-12-28 04:27"
-   },
-   {
-    "source": "BBC",
-    "title": "Ulster beat Connacht in festive derby to extend run",
-    "desc": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o",
-    "time": "2026-12-28 03:35"
+    "title": "Sunderland great Kerr dies aged 79",
+    "desc": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o",
+    "time": "2026-12-28 23:41"
    }
   ],
   "科技": [
+   {
+    "source": "BBC",
+    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "desc": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+    "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+    "time": "2026-12-29 09:44"
+   },
    {
     "source": "BBC",
     "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -356,23 +342,16 @@
     "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
     "time": "2026-12-25 22:01"
-   },
-   {
-    "source": "BBC",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-    "time": "2026-12-25 00:40"
-   },
-   {
-    "source": "BBC",
-    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-    "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-    "time": "2026-12-24 20:52"
    }
   ],
   "教育心理": [
+   {
+    "source": "BBC",
+    "title": "Special educational needs reform rollout 'patchy', minister says",
+    "desc": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+    "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+    "time": "2026-12-29 11:11"
+   },
    {
     "source": "BBC",
     "title": "More than 12,000 assaults on school staff in five years",
@@ -410,10 +389,59 @@
    },
    {
     "source": "BBC",
+    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+    "desc": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+    "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
+    "time": "2026-12-29 11:21"
+   },
+   {
+    "source": "BBC",
+    "title": "I travelled six hours a day to watch my husband die",
+    "desc": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+    "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
+    "time": "2026-12-29 05:34"
+   },
+   {
+    "source": "BBC",
+    "title": "Grant for charity's pen pal befriending service",
+    "desc": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
+    "url": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do",
+    "time": "2026-12-28 20:45"
+   },
+   {
+    "source": "BBC",
+    "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+    "desc": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+    "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro",
+    "time": "2026-12-28 18:02"
+   },
+   {
+    "source": "BBC",
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+    "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+    "time": "2026-12-28 17:09"
+   },
+   {
+    "source": "BBC",
     "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
     "desc": "Children are missing out on movement skills that could affect their long-term health, experts say.",
     "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo",
-    "time": "2026-12-28 05:37"
+    "time": "2026-12-28 15:33"
+   },
+   {
+    "source": "BBC",
+    "title": "Calls for more work on long-term island wellbeing",
+    "desc": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
+    "url": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo",
+    "time": "2026-12-28 15:30"
+   },
+   {
+    "source": "BBC",
+    "title": "Why I have travelled to India for endometriosis treatment",
+    "desc": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo",
+    "time": "2026-12-28 14:20"
    },
    {
     "source": "BBC",
@@ -428,106 +456,57 @@
     "desc": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
     "time": "2026-12-26 20:10"
-   },
-   {
-    "source": "BBC",
-    "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
-    "desc": "Peter McKenna, from Preston, says the Christmas films recognise those who \"make Christmas possible\".",
-    "url": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo",
-    "time": "2026-12-25 15:49"
-   },
-   {
-    "source": "BBC",
-    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-    "desc": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-    "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
-    "time": "2026-12-25 08:06"
-   },
-   {
-    "source": "BBC",
-    "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-    "desc": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-    "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o",
-    "time": "2026-12-25 06:28"
-   },
-   {
-    "source": "BBC",
-    "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-    "desc": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
-    "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo",
-    "time": "2026-12-25 01:34"
-   },
-   {
-    "source": "BBC",
-    "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-    "desc": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-    "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o",
-    "time": "2026-12-24 20:08"
-   },
-   {
-    "source": "BBC",
-    "title": "Asking public to make their own way to hospital 'not something we take lightly'",
-    "desc": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
-    "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o",
-    "time": "2026-12-24 19:22"
-   },
-   {
-    "source": "BBC",
-    "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-    "desc": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-    "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o",
-    "time": "2026-12-24 17:11"
    }
   ],
   "日文新聞": [
    {
     "source": "NHK",
-    "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
-    "desc": "政府関係者によりますと、2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚ら2人の死刑囚に、28日午前、刑が執行されました。 死刑の執行は、ことし8月以来…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
-    "time": "2026-12-28 08:52"
+    "title": "【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破",
+    "desc": "年末年始の帰省ラッシュが始まる中、29日午前、高松市のJR予讃線の踏切で、特急列車と車が衝突する事故がありました。この影響で、岡山と高松を結ぶJRが運転見合わせとなっていて、帰省客に影響が出ています。",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
+    "time": "2026-12-29 11:17"
    },
    {
     "source": "NHK",
-    "title": "【速報】関文科相 高市首相に辞表提出",
-    "desc": "関文部科学大臣は、自身の政治資金パーティーをめぐる指摘が相次ぐ中、高市総理大臣に辞表を提出しました。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
-    "time": "2026-12-28 08:43"
+    "title": "株価 値上がり キューバ攻撃の影響は限定的との見方",
+    "desc": "29日の東京株式市場は、アメリカのトランプ政権によるキューバへの軍事攻撃をめぐり地政学リスクが意識されているものの、日本企業への直接的な影響は限定的だという見方からまとまった売り注文は見られず、株価は…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99210",
+    "time": "2026-12-29 11:12"
    },
    {
     "source": "NHK",
-    "title": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
-    "desc": "北朝鮮に拉致され、今も消息が分かっていない曽我ミヨシさんが28日、95歳の誕生日を迎えました。 ともに拉致され帰国を果たした娘のひとみさんは「大好きな母がまだ私のそばに帰ってきていないことがすごくつら…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
-    "time": "2026-12-28 05:27"
+    "title": "新幹線下りが混雑のピーク 東京駅では家族連れなどが列作る",
+    "desc": "年末年始をふるさとや行楽地で過ごす人たちで、JR東京駅の新幹線のホームは、29日も午前中から多くの人で混雑しています。",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99202",
+    "time": "2026-12-29 10:53"
    },
    {
     "source": "NHK",
-    "title": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
-    "desc": "7月の熊本地震から12月28日で5か月です。 被災者の仮設住宅への入居が徐々に進む一方、今も避難所で生活する人が500人を超えるなど安心して暮らせる住まいを確保できないまま年を越す被災者も多い見通しで…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
-    "time": "2026-12-28 04:05"
+    "title": "米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？",
+    "desc": "キューバを攻撃したアメリカのトランプ政権は、攻撃の根拠を説明する資料を公表し、キューバの無人機がアメリカ本土への直接の軍事的脅威になると主張しました。これについてキューバ政府はトランプ政権の主張を否定…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+    "time": "2026-12-29 10:39"
    },
    {
     "source": "NHK",
-    "title": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
-    "desc": "スキーキャンプで新潟県湯沢町を訪れていた横浜市の3歳の男の子が道路脇の側溝で見つかり、死亡した事故を受けて、キャンプを実施した施設が保護者を対象に説明会を開きました。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
-    "time": "2026-12-28 00:35"
+    "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+    "desc": "来年1月から3月までに値上げが予定されている食品は4445品目と、ことしの同じ時期に比べておよそ3倍に上ることが民間の調査会社のまとめでわかりました。調査会社は、「消費税の減税を前に値上げを前倒しする…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99183",
+    "time": "2026-12-29 10:24"
    },
    {
     "source": "NHK",
-    "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
-    "desc": "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
-    "time": "2026-12-28 00:15"
+    "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+    "desc": "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によってフィンランドの領空に入った」と説明を受け…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
+    "time": "2026-12-29 09:29"
    },
    {
     "source": "NHK",
-    "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
-    "desc": "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。東国原氏は、16年ぶりに知事に復帰することになります。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-    "time": "2026-12-28 00:01"
+    "title": "佳子さま 32歳の誕生日",
+    "desc": "秋篠宮ご夫妻の次女の佳子さまは29日、32歳の誕生日を迎えられました。",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99144",
+    "time": "2026-12-29 04:15"
    }
   ]
  }
