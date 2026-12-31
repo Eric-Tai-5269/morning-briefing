@@ -1,341 +1,348 @@
 {
- "generated": "2026-12-30 09:51",
+ "generated": "2026-12-31 09:41",
  "errors": [],
  "groups": {
   "頭條": [
    {
     "source": "BBC",
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "desc": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-    "time": "2026-12-30 09:21"
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "desc": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+    "time": "2026-12-31 09:34"
+   },
+   {
+    "source": "BBC",
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "desc": "The latest attacks have drawn condemnation from countries around the world.",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+    "time": "2026-12-31 09:16"
+   },
+   {
+    "source": "BBC",
+    "title": "The 'quiet' Indian films that made a mark in 2026",
+    "desc": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+    "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+    "time": "2026-12-31 07:17"
+   },
+   {
+    "source": "BBC",
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+    "time": "2026-12-31 05:03"
+   },
+   {
+    "source": "BBC",
+    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "desc": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+    "time": "2026-12-31 03:17"
+   },
+   {
+    "source": "BBC",
+    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+    "time": "2026-12-31 02:49"
+   },
+   {
+    "source": "BBC",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+    "time": "2026-12-31 02:02"
+   },
+   {
+    "source": "BBC",
+    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+    "desc": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+    "time": "2026-12-31 01:50"
+   },
+   {
+    "source": "BBC",
+    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+    "time": "2026-12-31 00:27"
+   },
+   {
+    "source": "BBC",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+    "time": "2026-12-31 00:12"
+   },
+   {
+    "source": "BBC",
+    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "desc": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+    "time": "2026-12-30 23:32"
+   },
+   {
+    "source": "BBC",
+    "title": "New Dune film to be released in China despite cancellation of premiere",
+    "desc": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+    "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+    "time": "2026-12-30 20:51"
+   },
+   {
+    "source": "BBC",
+    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+    "desc": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+    "time": "2026-12-30 19:56"
+   },
+   {
+    "source": "BBC",
+    "title": "Corsican crime figure shot dead in French Riviera",
+    "desc": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+    "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+    "time": "2026-12-30 19:50"
+   },
+   {
+    "source": "BBC",
+    "title": "What reasons are US leaders giving for Cuba strikes?",
+    "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+    "time": "2026-12-30 19:43"
+   },
+   {
+    "source": "BBC",
+    "title": "Resident investigated after eight killed in German building collapse",
+    "desc": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+    "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+    "time": "2026-12-30 19:30"
    },
    {
     "source": "BBC",
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "desc": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-    "time": "2026-12-30 09:21"
+    "time": "2026-12-30 18:47"
    },
    {
     "source": "BBC",
-    "title": "The end of the world? Why some experts are worried - and others aren't",
-    "desc": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
-    "time": "2026-12-30 09:03"
-   },
-   {
-    "source": "BBC",
-    "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-    "desc": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-    "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-    "time": "2026-12-30 08:47"
-   },
-   {
-    "source": "BBC",
-    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-    "desc": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-    "time": "2026-12-30 07:46"
-   },
-   {
-    "source": "BBC",
-    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-    "time": "2026-12-30 05:34"
-   },
-   {
-    "source": "BBC",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-    "time": "2026-12-30 03:26"
-   },
-   {
-    "source": "BBC",
-    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "desc": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-    "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-    "time": "2026-12-30 01:54"
-   },
-   {
-    "source": "BBC",
-    "title": "How the rivalry between the US and Cuba began",
-    "desc": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
-    "time": "2026-12-29 23:02"
-   },
-   {
-    "source": "BBC",
-    "title": "One dead and five injured after California Sikh temple shooting",
-    "desc": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-    "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
-    "time": "2026-12-29 22:27"
-   },
-   {
-    "source": "BBC",
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "desc": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-    "time": "2026-12-29 21:52"
-   },
-   {
-    "source": "BBC",
-    "title": "US strike on Havana in maps and images",
-    "desc": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
-    "time": "2026-12-29 21:34"
-   },
-   {
-    "source": "BBC",
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "desc": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-    "time": "2026-12-29 19:22"
-   },
-   {
-    "source": "BBC",
-    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-    "desc": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
-    "time": "2026-12-29 19:19"
-   },
-   {
-    "source": "BBC",
-    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "desc": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
-    "time": "2026-12-29 10:49"
-   },
-   {
-    "source": "BBC",
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "desc": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-    "time": "2026-12-29 09:41"
-   },
-   {
-    "source": "BBC",
-    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
-    "time": "2026-12-29 08:02"
-   },
-   {
-    "source": "BBC",
-    "title": "Japan executes man who stabbed 19 people to death in a care home",
-    "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
-    "time": "2026-12-28 15:15"
+    "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+    "desc": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+    "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+    "time": "2026-12-30 18:28"
    },
    {
     "source": "Al Jazeera",
-    "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-    "desc": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
-    "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
-    "time": "2026-12-30 09:13"
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "desc": "This is a breaking news story.",
+    "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+    "time": "2026-12-31 08:40"
    },
    {
     "source": "Al Jazeera",
-    "title": "Muslims in German town to lose prayer space after AfD resolution",
-    "desc": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
-    "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
-    "time": "2026-12-30 08:56"
+    "title": "Why does Gadarif matter in Sudan’s war?",
+    "desc": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+    "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war",
+    "time": "2026-12-31 08:06"
    },
    {
     "source": "Al Jazeera",
-    "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-    "desc": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-    "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
-    "time": "2026-12-30 08:45"
+    "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "desc": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+    "time": "2026-12-31 08:00"
    },
    {
     "source": "Al Jazeera",
-    "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-    "desc": "Border residents weigh security concerns against family ties and livelihoods.",
-    "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
-    "time": "2026-12-30 08:01"
+    "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+    "desc": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
+    "time": "2026-12-31 07:29"
    },
    {
     "source": "Al Jazeera",
-    "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-    "desc": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
-    "time": "2026-12-30 08:00"
+    "title": "How are Cubans reacting to the US attack on Havana?",
+    "desc": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
+    "time": "2026-12-31 06:42"
    },
    {
     "source": "Al Jazeera",
-    "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-    "desc": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba",
-    "time": "2026-12-30 07:44"
+    "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+    "desc": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
+    "time": "2026-12-31 05:02"
    },
    {
     "source": "Al Jazeera",
-    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "desc": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
-    "time": "2026-12-30 07:42"
+    "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+    "desc": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
+    "time": "2026-12-31 04:55"
    },
    {
     "source": "Al Jazeera",
-    "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-    "desc": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
-    "time": "2026-12-30 07:24"
+    "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+    "desc": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
+    "time": "2026-12-31 04:41"
    },
    {
     "source": "Al Jazeera",
-    "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "desc": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
-    "time": "2026-12-30 05:44"
+    "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+    "desc": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+    "time": "2026-12-31 04:40"
    },
    {
     "source": "Al Jazeera",
-    "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-    "desc": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-    "time": "2026-12-30 05:06"
+    "title": "Greece to enforce social media ban for under-15s from January 1",
+    "desc": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+    "time": "2026-12-31 04:35"
    },
    {
     "source": "Al Jazeera",
-    "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-    "desc": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
-    "time": "2026-12-30 04:10"
+    "title": "New Ukraine peace talks possible in January, Kremlin says",
+    "desc": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+    "time": "2026-12-31 04:26"
    },
    {
     "source": "Al Jazeera",
-    "title": "MSF suspends South Sudan clinics after staff attacks",
-    "desc": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
-    "time": "2026-12-30 04:01"
+    "title": "In Lebanon’s capital, one crisis bleeds into the next",
+    "desc": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
+    "time": "2026-12-31 03:59"
    },
    {
     "source": "Al Jazeera",
-    "title": "UN Security Council members spar over US strike on Cuba, international law",
-    "desc": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
-    "time": "2026-12-30 03:15"
+    "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+    "desc": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+    "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+    "time": "2026-12-31 03:21"
    },
    {
     "source": "Al Jazeera",
-    "title": "Israel joining UNICEF board despite killing over 20,000 children",
-    "desc": "The Israeli military remains on the UN blacklist for grave violations against children.",
-    "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
-    "time": "2026-12-30 03:13"
+    "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+    "desc": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+    "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+    "time": "2026-12-31 03:08"
    }
   ],
   "運動": [
    {
     "source": "Al Jazeera",
-    "title": "Manchester City draw at Everton to stumble in Premier League title race",
-    "desc": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-    "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs",
-    "time": "2026-12-30 07:52"
+    "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+    "desc": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+    "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller",
+    "time": "2026-12-31 06:46"
    },
    {
     "source": "BBC",
-    "title": "'Be careful what you wish for' - Moyes warns fans",
-    "desc": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
-    "time": "2026-12-30 07:54"
+    "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+    "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
+    "time": "2026-12-31 08:58"
    },
    {
     "source": "BBC",
-    "title": "Cross ends Greaves' dream run as Littler marches on",
-    "desc": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo",
-    "time": "2026-12-30 07:45"
+    "title": "Who has made Troy's Premier League team of the week?",
+    "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo",
+    "time": "2026-12-31 08:09"
    },
    {
     "source": "BBC",
-    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-    "desc": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
-    "time": "2026-12-30 07:23"
+    "title": "Why Man Utd's January agenda hangs on Rashford's future",
+    "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+    "time": "2026-12-31 08:08"
    },
    {
     "source": "BBC",
-    "title": "Cardiff confident of keeping 19-goal midfielder Moylan",
-    "desc": "The Republic of Ireland international finishes 2026 as the leading marksman in the second tier.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro",
-    "time": "2026-12-30 07:23"
+    "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+    "desc": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo",
+    "time": "2026-12-31 08:06"
    },
    {
     "source": "BBC",
-    "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-    "desc": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
-    "time": "2026-12-30 07:12"
+    "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+    "desc": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+    "time": "2026-12-31 07:56"
    },
    {
     "source": "BBC",
-    "title": "Title race finely poised after 'not vintage' stalemate",
-    "desc": "It may not have been the festive thriller supporters had hoped for as Linfield and Coleraine played out a goalless draw at Windsor Park in the battle for top spot heading into 2027.",
-    "url": "https://www.bbc.co.uk/sport/articles/c65yyxpgpv7vo",
-    "time": "2026-12-30 07:03"
+    "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+    "desc": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o",
+    "time": "2026-12-31 07:55"
    },
    {
     "source": "BBC",
-    "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-    "desc": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
-    "time": "2026-12-30 06:32"
+    "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+    "desc": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+    "time": "2026-12-31 07:45"
    },
    {
     "source": "BBC",
-    "title": "Arsenal must use 'special talent' Dowman - Arteta",
-    "desc": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo",
-    "time": "2026-12-30 06:31"
+    "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+    "desc": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
+    "time": "2026-12-31 07:21"
    },
    {
     "source": "BBC",
-    "title": "'She's world class' - Greaves' historic run is just the start",
-    "desc": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
-    "time": "2026-12-30 06:21"
+    "title": "Cricket coach honoured after 30 years of service",
+    "desc": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+    "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo",
+    "time": "2026-12-31 06:54"
    },
    {
     "source": "BBC",
-    "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-    "desc": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
-    "time": "2026-12-30 04:00"
+    "title": "Musetti beats Djokovic for £5.65m Six Kings win",
+    "desc": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.65m in the Six Kings Slam exhibition tournament in Riyadh.",
+    "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o",
+    "time": "2026-12-31 06:49"
    },
    {
     "source": "BBC",
-    "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-    "desc": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo",
-    "time": "2026-12-30 03:13"
+    "title": "Cycling coach, 20, recognised in New Year Honours",
+    "desc": "Caitlyn Beardsmore says she found out she was receiving a British Empire Medal on her birthday.",
+    "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo",
+    "time": "2026-12-31 06:45"
    },
    {
     "source": "BBC",
-    "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
-    "desc": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
-    "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o",
-    "time": "2026-12-30 02:09"
+    "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+    "desc": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+    "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo",
+    "time": "2026-12-31 06:31"
    },
    {
     "source": "BBC",
-    "title": "Why did clubs fail to vote through youth football changes in 2026?",
-    "desc": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
-    "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
-    "time": "2026-12-30 01:30"
+    "title": "Cricketer Woakes among New Year Honours recipients",
+    "desc": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+    "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o",
+    "time": "2026-12-31 06:31"
    },
    {
     "source": "BBC",
-    "title": "Aluko likely to lead Ipswich in next two games",
-    "desc": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
-    "time": "2026-12-30 01:20"
+    "title": "MBEs for Halfpenny, North, Pritchard and Ramsey in New Year Honours",
+    "desc": "Ex-Wales rugby internationals Leigh Halfpenny and George North, Paralympic gold medalist Ben Pritchard and Wales footballer turned coach Aaron Ramsey are awarded MBEs.",
+    "url": "https://www.bbc.co.uk/sport/articles/crgqq9nj7qxgo",
+    "time": "2026-12-31 06:31"
    }
   ],
   "科技": [
+   {
+    "source": "BBC",
+    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+    "time": "2026-12-31 09:38"
+   },
    {
     "source": "BBC",
     "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -359,6 +366,13 @@
    }
   ],
   "教育心理": [
+   {
+    "source": "BBC",
+    "title": "Mums who pushed for online safety changes get New Year Honours",
+    "desc": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+    "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo",
+    "time": "2026-12-31 06:32"
+   },
    {
     "source": "BBC",
     "title": "Newly released government files show concerns over George Best's funeral funding",
@@ -396,10 +410,45 @@
    },
    {
     "source": "BBC",
-    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "desc": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
-    "time": "2026-12-25 16:19"
+    "title": "Can the food we eat boost our mood?",
+    "desc": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+    "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo",
+    "time": "2026-12-31 09:18"
+   },
+   {
+    "source": "BBC",
+    "title": "Dignity lost as blood cancer patients isolate for weeks with just a commode",
+    "desc": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
+    "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o",
+    "time": "2026-12-31 06:31"
+   },
+   {
+    "source": "BBC",
+    "title": "Adult obesity has risen in past decade - survey",
+    "desc": "Over half of respondents were overweight, according to their BMI.",
+    "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo",
+    "time": "2026-12-30 23:18"
+   },
+   {
+    "source": "BBC",
+    "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+    "desc": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo",
+    "time": "2026-12-30 18:54"
+   },
+   {
+    "source": "BBC",
+    "title": "Living in my car meant I had to turn down bowel surgery",
+    "desc": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+    "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo",
+    "time": "2026-12-30 14:38"
+   },
+   {
+    "source": "BBC",
+    "title": "Through something utterly traumatic, I found a true passion",
+    "desc": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+    "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o",
+    "time": "2026-12-30 14:14"
    },
    {
     "source": "BBC",
@@ -428,99 +477,57 @@
     "desc": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
     "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro",
     "time": "2026-12-28 18:02"
-   },
-   {
-    "source": "BBC",
-    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-    "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
-    "time": "2026-12-28 17:09"
-   },
-   {
-    "source": "BBC",
-    "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-    "desc": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-    "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo",
-    "time": "2026-12-28 15:33"
-   },
-   {
-    "source": "BBC",
-    "title": "Calls for more work on long-term island wellbeing",
-    "desc": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
-    "url": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo",
-    "time": "2026-12-28 15:30"
-   },
-   {
-    "source": "BBC",
-    "title": "Why I have travelled to India for endometriosis treatment",
-    "desc": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo",
-    "time": "2026-12-28 14:20"
-   },
-   {
-    "source": "BBC",
-    "title": "Why 2027 could be a bumpy year for NI's health service",
-    "desc": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
-    "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro",
-    "time": "2026-12-27 17:28"
-   },
-   {
-    "source": "BBC",
-    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-    "desc": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-    "time": "2026-12-26 20:10"
    }
   ],
   "日文新聞": [
    {
     "source": "NHK",
-    "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
-    "desc": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげました。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
-    "time": "2026-12-30 09:13"
+    "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+    "desc": "アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+    "time": "2026-12-31 07:51"
    },
    {
     "source": "NHK",
-    "title": "JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ",
-    "desc": "JR西日本によりますと、運行管理システムのトラブルが起こったため、広島県と山口県の在来線は、広い範囲で運転を見合わせていましたが、システムが復旧し、午前8時45分ごろから順次、運転を再開しています。 …",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
-    "time": "2026-12-30 09:04"
+    "title": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
+    "desc": "強い冬型の気圧配置などの影響で元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。 最新の気象情報や交通情報を確認し、移動の時間帯や経路の変更を検討するな…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99596",
+    "time": "2026-12-31 06:40"
    },
    {
     "source": "NHK",
-    "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
-    "desc": "NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしていると非難しました。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
-    "time": "2026-12-30 08:42"
+    "title": "群馬 草津白根山の本白根山 噴火警戒レベル2に 噴石に警戒",
+    "desc": "群馬県にある草津白根山の「本白根山」で火山性地震や火山性微動が増加し、気象庁は31日午前、火口周辺警報を発表し、噴火警戒レベルを「2」に引き上げました。「本白根山」の火口からおおむね1キロの範囲で大き…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99576",
+    "time": "2026-12-31 06:17"
    },
    {
     "source": "NHK",
-    "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-    "desc": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難や懸念の声が相次ぎました。",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-    "time": "2026-12-30 08:24"
+    "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+    "desc": "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+    "time": "2026-12-31 05:59"
    },
    {
     "source": "NHK",
-    "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-    "desc": "30日未明、大阪・生野区の住宅で火事があり、隣接する住宅にも延焼しました。 警察によりますと、火元の住宅に住む高齢の夫婦とその娘の3人と連絡が取れていないということで、警察と消防が確認を進めています…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
-    "time": "2026-12-30 06:11"
+    "title": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+    "desc": "アメリカによるキューバへの軍事攻撃をめぐり、キューバのディアスカネル大統領は「降伏はありえない」として圧力には屈しないという姿勢を強調しました。一方、アメリカでは1月から議会の主導権を握る野党 民主党…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99567",
+    "time": "2026-12-31 05:53"
    },
    {
     "source": "NHK",
-    "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
-    "desc": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が、アメリカ軍がキューバに侵攻した場合、生け…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
-    "time": "2026-12-30 04:36"
+    "title": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+    "desc": "30日夜、新潟市秋葉区で車3台が関係する事故があり、このうち1台の軽乗用車に乗っていた4歳の女の子など3人が死亡しました。当時、現場周辺の道路は凍結していたということで、警察が詳しい状況を調べています…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99569",
+    "time": "2026-12-31 05:27"
    },
    {
     "source": "NHK",
-    "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
-    "desc": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、集まりを主催した元自衛隊員が「隊員を青森県に連れて帰るまでの間に知り合いの医師資格を持つ自衛隊関係者に電話で相談し、…",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
-    "time": "2026-12-30 04:21"
+    "title": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+    "desc": "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の広い範囲で大荒れの天気となり、日本海側を中心に大雪となる見込みです。北日本では猛吹雪となるおそれもあり、気象庁は大雪や猛吹雪による交通への影…",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+    "time": "2026-12-31 05:08"
    }
   ]
  }
